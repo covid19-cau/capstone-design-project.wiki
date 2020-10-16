@@ -35,3 +35,4 @@ _2020. 09. 17_   [[4th Proposal.docx]](https://github.com/covid19-cau/capstone-d
 * Week 6   [[5th Week Presentation.ppt]]()
 
 * Week 7   [[Mid-term Demo Presentation.ppt]]()
+----
