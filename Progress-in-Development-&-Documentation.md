@@ -5,28 +5,28 @@
 
 * Week 1
 
-2020. 09. 12 [[1st Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx)
+2020. 9. 12 [[1st Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx)
 
 Add Goal to demos, Time schedule for each member, 
 Our thoughts on the admin site, Explanation of how to measure 
 the test coverage, Project description of general gym ......
 
-2020. 09. 13 [[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
+2020. 9. 13 [[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
 
 Add Admin page, Modify Time schedule according to member’s work ......
 
-2020. 09. 14 [[3rd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx)
+2020. 9. 14 [[3rd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx)
 
 Add Specific design and explanation of the Admin page,
 Modify Designed pictures to explain it in English  ......
 
-2020. 09. 17 [[4th Proposal.docx] - Accepted](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)
+2020. 9. 17 [[4th Proposal.docx] - Accepted](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)
 
 * Week 2   [[Proposal Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392563/Capstone.Design.proposal.pptx)
 
-* Week 3   [[2th Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392563/Capstone.Design.proposal.pptx)
+* Week 3   [[2nd Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392563/Capstone.Design.proposal.pptx)
 
-* Week 4   [[3th Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392577/Team.covid19.4th.week.presentation.3.pptx)
+* Week 4   [[3rd Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392577/Team.covid19.4th.week.presentation.3.pptx)
 
 * Week 5   [[4th Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392578/Team.COVID-19.4th.Week.presentation.1.pptx)
 
