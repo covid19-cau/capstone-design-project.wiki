@@ -7,22 +7,22 @@
 
 ----
 
-_2020. 09. 12_ [[1st Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx) **- Rejected**
+_2020. 09. 12_   [[1st Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx) **- Rejected**
 
 Add Goal to demos, Time schedule for each member, 
 Our thoughts on the admin site, Explanation of how to measure 
 the test coverage, Project description of general gym ......
 
-_2020. 09. 13_ [[2nd Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx) **- Rejected**
+_2020. 09. 13_   [[2nd Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx) **- Rejected**
 
 Add Admin page, Modify Time schedule according to member’s work ......
 
-_2020. 09. 14_ [[3rd Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx) **- Rejected**
+_2020. 09. 14_   [[3rd Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx) **- Rejected**
 
 Add Specific design and explanation of the Admin page,
 Modify Designed pictures to explain it in English  ......
 
-_2020. 09. 17_ [[4th Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)  **- Accepted !**
+_2020. 09. 17_   [[4th Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)  **- Accepted !**
 
 ----
 
