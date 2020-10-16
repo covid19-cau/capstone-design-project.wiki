@@ -11,7 +11,7 @@ Add Goal to demos, Time schedule for each member,
 Our thoughts on the admin site, Explanation of how to measure 
 the test coverage, Project description of general gym ......
 
-2020. /09. 13 [[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
+2020.  09.  13 [[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
 
 Add Admin page, Modify Time schedule according to member’s work ......
 
