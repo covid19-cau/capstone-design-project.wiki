@@ -2,10 +2,8 @@
 ### Progress in Development & Documentation
 ----
 * ##### [[Minutes of Meeting]](https://www.notion.so/61b02ab7dd874f2da83e34a3012e7c01)
-
-* Week 1
-
 ----
+* Week 1
 
 _2020. 09. 12_   [[1st Proposal.docx]](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx) **- Rejected**
 
