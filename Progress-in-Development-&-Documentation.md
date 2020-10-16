@@ -3,13 +3,15 @@
 ----
 * ##### [[Minutes of Meeting]](https://www.notion.so/61b02ab7dd874f2da83e34a3012e7c01)
 
-* Week 1   [[1st Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx)
+* Week 1
 
-           [[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
+[[1st Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392547/Team.covid19.Proposal.docx)
 
-           [[3rd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx)
+[[2nd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392540/Team.covid19.Proposal.2-1.3.docx)
 
-           [[4th Proposal.docx] - Accepted](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)
+[[3rd Proposal.docx] - Rejected](https://github.com/covid19-cau/capstone-design-project/files/5392539/Team.covid19.Proposal.3-1.1.docx)
+
+[[4th Proposal.docx] - Accepted](https://github.com/covid19-cau/capstone-design-project/files/5266102/Team.covid19.Proposal.4.docx)
 
 * Week 2   [[Proposal Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392563/Capstone.Design.proposal.pptx)
 
