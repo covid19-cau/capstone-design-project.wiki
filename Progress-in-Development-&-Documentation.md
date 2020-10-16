@@ -21,4 +21,6 @@
 
 * Week 5   [[4th Week Presentation.ppt]](https://github.com/covid19-cau/capstone-design-project/files/5392578/Team.COVID-19.4th.Week.presentation.1.pptx)
 
-* Week 6   [[5th Week Presentation.ppt]]
+* Week 6   [[5th Week Presentation.ppt]]()
+
+* Week 7   [[Mid-term Demo Presentation.ppt]]()
